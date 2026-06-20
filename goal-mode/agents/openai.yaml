@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal Mode"
+  short_description: "Structured long-running goal workflow"
+  default_prompt: "Use $goal-mode to manage this complex multi-step task as a tracked Goal Mode workflow."
